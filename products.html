@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>產品中心 - 銀湖製造</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background-color: #F8F9FA;
+            color: #333333;
+            line-height: 1.6;
+        }
+        /* 導航欄（與首頁保持高度一致） */
+        header { background-color: #FFFFFF; box-shadow: 0 2px 10px rgba(0,0,0,0.05); position: fixed; width: 100%; top: 0; z-index: 1000; }
+        .nav-container { max-width: 1200px; margin: 0 auto; padding: 20px; display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-size: 22px; font-weight: 700; color: #2C6E85; text-decoration: none; }
+        .nav-links a { color: #555555; text-decoration: none; margin-left: 30px; font-size: 15px; font-weight: 500; }
+        .nav-links a:hover, .nav-links a.active { color: #2C6E85; }
+
+        /* 頁頭橫幅 */
+        .page-banner {
+            margin-top: 70px;
+            padding: 60px 20px;
+            background-color: #2C6E85;
+            color: #FFFFFF;
+            text-align: center;
+        }
+        .page-banner h1 { font-size: 36px; margin-bottom: 10px; }
+
+        /* 產品列表區域 */
+        .products-container { max-width: 1200px; margin: 50px auto; padding: 0 20px; }
+        .product-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 40px; }
+        
+        .product-card { background: #FFFFFF; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.03); border: 1px solid #E2E8F0; }
+        .product-image { 
+            height: 240px; 
+            background-color: #ECEFF1; /* 臨時灰色背景，後續放入您的實體照片 */
+            display: flex; align-items: center; justify-content: center; color: #90A4AE;
+            font-size: 14px;
+        }
+        .product-info { padding: 30px; }
+        .product-title { font-size: 22px; color: #2C6E85; margin-bottom: 15px; font-weight: 600; }
+        .product-desc { font-size: 14px; color: #666666; margin-bottom: 20px; text-align: justify; }
+        
+        /* 參數表格樣式 */
+        .specs-table { width: 100%; border-collapse: collapse; margin-bottom: 25px; font-size: 13px; }
+        .specs-table th, .specs-table td { padding: 8px 12px; border: 1px solid #E2E8F0; text-align: left; }
+        .specs-table th { background-color: #F8F9FA; color: #2C6E85; font-weight: 600; }
+
+        .btn-inquiry {
+            display: block; text-align: center; background-color: #E67E22; color: #FFFFFF;
+            padding: 12px; border-radius: 4px; text-decoration: none; font-weight: 600; transition: background 0.3s;
+        }
+        .btn-inquiry:hover { background-color: #D35400; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">YINHU 銀湖製造</a>
+            <nav class="nav-links">
+                <a href="index.html">首頁</a>
+                <a href="products.html" class="active">產品中心</a>
+                <a href="contact.html">聯繫我們</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="page-banner">
+        <h1>產品中心</h1>
+        <p>高純度、高規格石墨熱場與高精密結構件定製專家</p>
+    </div>
+
+    <div class="products-container">
+        <div class="product-grid">
+            <div class="product-card">
+                <div class="product-image"><img src="images/product-box.jpg" alt="鋰電負極燒結石墨匣缽" style="width:100%; height:100%; object-fit:cover;"></div>
+                <div class="product-info">
+                    <div class="product-title">鋰電負極燒結石墨匣缽</div>
+                    <div class="product-desc">專為磷酸鐵鋰、三元材料及矽碳負極高溫燒結設計。選用優質高純、高密度石墨原料，經多軸 CNC 精密加工，具備極佳的抗開裂、耐腐蝕性能與超長循環壽命。</div>
+                    <table class="specs-table">
+                        <tr><th>技術指標</th><th>典型數值</th></tr>
+                        <tr><td>體積密度 (g/cm³)</td><td>≥ 1.75</td></tr>
+                        <tr><td>灰分 (ppm)</td><td>≤ 100</td></tr>
+                        <tr><td>抗折強度 (MPa)</td><td>≥ 35</td></tr>
+                    </table>
+                    <a href="contact.html" class="btn-inquiry">定制該產品方案</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image"><img src="images/product-parts.jpg" alt="定製化石墨精密結構件" style="width:100%; height:100%; object-fit:cover;"></div>
+                <div class="product-info">
+                    <div class="product-title">定製化石墨精密結構件</div>
+                    <div class="product-desc">依托高剛性數控加工中心與標準化刀具管理體系，滿足新能源、半導體領域複雜幾何形狀的柔性定製需求，公差嚴格控制在微米級。</div>
+                    <table class="specs-table">
+                        <tr><th>技術指標</th><th>典型數值</th></tr>
+                        <tr><td>加工公差 (mm)</td><td>± 0.05</td></tr>
+                        <tr><td>表面粗糙度 (μm)</td><td>Ra 1.6</td></tr>
+                        <tr><td>抗壓強度 (MPa)</td><td>≥ 70</td></tr>
+                    </table>
+                    <a href="contact.html" class="btn-inquiry">提交圖紙評估</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

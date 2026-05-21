@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>聯繫我們 - 銀湖製造</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background-color: #F8F9FA; color: #333333; line-height: 1.6;
+        }
+        header { background-color: #FFFFFF; box-shadow: 0 2px 10px rgba(0,0,0,0.05); position: fixed; width: 100%; top: 0; z-index: 1000; }
+        .nav-container { max-width: 1200px; margin: 0 auto; padding: 20px; display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-size: 22px; font-weight: 700; color: #2C6E85; text-decoration: none; }
+        .nav-links a { color: #555555; text-decoration: none; margin-left: 30px; font-size: 15px; font-weight: 500; }
+        .nav-links a:hover, .nav-links a.active { color: #2C6E85; }
+
+        .page-banner { margin-top: 70px; padding: 60px 20px; background-color: #2C6E85; color: #FFFFFF; text-align: center; }
+        .page-banner h1 { font-size: 36px; margin-bottom: 10px; }
+
+        .contact-container { max-width: 1200px; margin: 50px auto; padding: 0 20px; display: grid; grid-template-columns: 1fr 1fr; gap: 50px; }
+        @media (max-width: 768px) { .contact-container { grid-template-columns: 1fr; } }
+
+        /* 表單樣式 */
+        .inquiry-form { background: #FFFFFF; padding: 40px; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.03); border-top: 4px solid #2C6E85; }
+        .form-title { font-size: 22px; color: #2C6E85; margin-bottom: 25px; font-weight: 600; }
+        .form-group { margin-bottom: 20px; }
+        .form-group label { display: block; margin-bottom: 8px; font-size: 14px; font-weight: 500; color: #555555; }
+        .form-control { width: 100%; padding: 12px; border: 1px solid #CCCCCC; border-radius: 4px; font-size: 14px; }
+        .form-control:focus { outline: none; border-color: #2C6E85; }
+        
+        .btn-submit { width: 100%; background-color: #E67E22; color: #FFFFFF; border: none; padding: 14px; border-radius: 4px; font-size: 16px; font-weight: 600; cursor: pointer; transition: background 0.3s; }
+        .btn-submit:hover { background-color: #D35400; }
+
+        /* 聯繫信息樣式 */
+        .contact-info { padding: 20px 0; }
+        .info-title { font-size: 22px; color: #2C6E85; margin-bottom: 25px; font-weight: 600; }
+        .info-item { margin-bottom: 25px; font-size: 15px; }
+        .info-item strong { color: #2C6E85; display: block; margin-bottom: 5px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">YINHU 銀湖製造</a>
+            <nav class="nav-links">
+                <a href="index.html">首頁</a>
+                <a href="products.html">產品中心</a>
+                <a href="contact.html" class="active">聯繫我們</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="page-banner">
+        <h1>聯繫我們 & 技術詢價</h1>
+        <p>您的下一個新能源項目，需要更可靠的燒結載體方案嗎？</p>
+    </div>
+
+    <div class="contact-container">
+        <form class="inquiry-form" onsubmit="alert('提交成功！研發技術團隊將在24小時內與您聯繫。'); return false;">
+            <div class="form-title">在線提交定製需求</div>
+            <div class="form-group">
+                <label>您的姓名 / 公司名稱</label>
+                <input type="text" class="form-control" placeholder="例如：張總 / 某某新能源材料公司" required>
+            </div>
+            <div class="form-group">
+                <label>聯繫電話 / 電子郵件</label>
+                <input type="text" class="form-control" required>
+            </div>
+            <div class="form-group">
+                <label>適用材料體系</label>
+                <select class="form-control">
+                    <option>磷酸鐵鋰負極</option>
+                    <option>三元材料</option>
+                    <option>矽碳負極</option>
+                    <option>其他高端石墨精加工件</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label>期望匣缽規格及描述 (或上傳 CAD/3D 圖紙需求)</label>
+                <textarea class="form-control" rows="4" placeholder="請輸入長×寬×高（mm）或特殊公差要求..."></textarea>
+            </div>
+            <button type="submit" class="btn-submit">提交詢價方案</button>
+        </form>
+
+        <div class="contact-info">
+            <div class="info-title">銀湖製造工廠總部</div>
+            <div class="info-item">
+                <strong>工廠地址</strong>
+                浙江省杭州市（或您工廠的具體地址）
+            </div>
+            <div class="info-item">
+                <strong>商務與技術諮詢熱線</strong>
+                +86 (0571) XXXX-XXXX（歡迎致電洽談）
+            </div>
+            <div class="info-item">
+                <strong>官方電子郵件</strong>
+                info@yhjzsm.com / sales@yhjzsm.com
+            </div>
+            <div class="info-item">
+                <strong>服務承諾</strong>
+                收到 CAD/.stp 圖紙後，技術研發團隊將在 24 小時內完成工藝可行性評估並給出初步報價。
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

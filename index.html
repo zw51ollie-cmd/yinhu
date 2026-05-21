@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>银湖制造 - 网站视觉样式原型</title>
+    <style>
+        /* --- 1. 基础全局样式（60% 的白色/极浅灰留白） --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans SC", sans-serif;
+            background-color: #F8F9FA; /* 极浅灰底色 */
+            color: #333333;
+            line-height: 1.6;
+        }
+
+        /* --- 2. 导航栏样式 --- */
+        header {
+            background-color: #FFFFFF;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo {
+            font-size: 22px;
+            font-weight: 700;
+            color: #2C6E85; /* 主题蓝 */
+            text-decoration: none;
+            letter-spacing: 1px;
+        }
+        .nav-links a {
+            color: #555555;
+            text-decoration: none;
+            margin-left: 30px;
+            font-size: 15px;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        .nav-links a:hover, .nav-links a.active {
+            color: #2C6E85; /* 主题蓝悬停 */
+        }
+
+        /* --- 3. 首屏主视觉（30% 主题蓝蒙版 + 动态视频/图片感） --- */
+        .hero-section {
+            margin-top: 70px;
+            height: 80vh;
+            /* 这里使用渐变色模拟主题蓝蒙版遮罩在现代数控车床背景上的视觉效果 */
+            <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(135deg, rgba(44, 110, 133, 0.6), rgba(20, 50, 60, 0.5)); z-index: 2;"></div>
+                        url('https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&q=80&w=1200') no-repeat center/cover;
+            display: flex;
+            align-items: center;
+            color: #FFFFFF;
+            padding: 0 20px;
+        }
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        .hero-content h1 {
+            font-size: 48px;
+            font-weight: 700;
+            margin-bottom: 20px;
+            letter-spacing: 2px;
+        }
+        .hero-content p {
+            font-size: 18px;
+            color: #E2E8F0; /* 浅灰白 */
+            margin-bottom: 40px;
+            font-weight: 300;
+        }
+
+        /* --- 4. 按钮样式（10% 点缀色活用） --- */
+        .btn {
+            display: inline-block;
+            padding: 14px 30px;
+            border-radius: 4px;
+            font-size: 16px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+        .btn-primary {
+            background-color: #E67E22; /* 10% 点缀活力橙 */
+            color: #FFFFFF;
+            border: 1px solid #E67E22;
+            margin-right: 15px;
+            box-shadow: 0 4px 15px rgba(230, 126, 34, 0.3);
+        }
+        .btn-primary:hover {
+            background-color: #D35400;
+            transform: translateY(-2px);
+        }
+        .btn-secondary {
+            background-color: transparent;
+            color: #FFFFFF;
+            border: 2px solid #FFFFFF;
+        }
+        .btn-secondary:hover {
+            background-color: #FFFFFF;
+            color: #2C6E85;
+            transform: translateY(-2px);
+        }
+
+        /* --- 5. 核心数据看板（白底 + 主题蓝文字呈现） --- */
+        .features-section {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 90px 20px;
+            text-align: center;
+        }
+        .section-title {
+            font-size: 32px;
+            color: #2C6E85; /* 主题蓝大标题 */
+            margin-bottom: 60px;
+            position: relative;
+            padding-bottom: 15px;
+        }
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 50px;
+            height: 3px;
+            background-color: #E67E22; /* 点缀色线条 */
+        }
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        .card {
+            background-color: #FFFFFF;
+            padding: 40px 30px;
+            border-radius: 6px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.02);
+            border-top: 4px solid #2C6E85; /* 卡片顶部边框突显主题色 */
+            transition: transform 0.3s;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(44, 110, 133, 0.1);
+        }
+        .card-number {
+            font-size: 38px;
+            font-weight: 700;
+            color: #2C6E85; /* 主题蓝放大数字 */
+            margin-bottom: 15px;
+        }
+        .card-title {
+            font-size: 18px;
+            color: #333333;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+        .card-text {
+            font-size: 14px;
+            color: #666666;
+            text-align: justify;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">YINHU 銀湖製造</a>
+            <nav class="nav-links">
+                <a href="index.html" class="active">首頁</a>
+                <a href="products.html">產品中心</a>
+                <a href="contact.html">聯繫我們</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero-section" style="position: relative; overflow: hidden;">
+        <video autoplay loop muted playsinline style="position: absolute; top: 50%; left: 50%; min-width: 100%; min-height: 100%; width: auto; height: auto; transform: translate(-50%, -50%); z-index: 1; object-fit: cover;">
+            <source src="images/hero-bg.mp4" type="video/mp4">
+        </video>
+        <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(135deg, rgba(44, 110, 133, 0.9), rgba(20, 50, 60, 0.8)); z-index: 2;"></div>
+        
+        <div class="hero-content" style="position: relative; z-index: 3;">
+            <h1>精准，赋能绿色能源核心</h1>
+            <p>专注于锂电池负极材料高温烧结石墨匣钵。集高精度 CNC 加工、严苛品控与定制化研发于一体的 B2B 可靠伙伴。</p>
+            <a href="contact.html" class="btn btn-primary">获取定制方案</a>
+            <a href="contact.html" class="btn btn-secondary">联系我们</a>
+        </div>
+    </section>
+    <section class="features-section">
+        <h2 class="section-title">为什么新能源头部企业选择银湖？</h2>
+        <div class="grid-container">
+            <div class="card">
+                <div class="card-number">±0.05mm</div>
+                <div class="card-title">微米级精密加工</div>
+                <div class="card-text">依托多轴 CNC 加工中心，严格控制成品尺寸公差，确保匣钵在自动化装料与堆叠过程中的极致顺畅。</div>
+            </div>
+            <div class="card">
+                <div class="card-number">100%</div>
+                <div class="card-title">物理防错追溯</div>
+                <div class="card-text">将确定性锁进流程，全车间推行 Poka-yoke 防呆与气动精密感应机制，杜绝人工作业的偶发性失误。</div>
+            </div>
+            <div class="card">
+                <div class="card-number">&le;100ppm</div>
+                <div class="card-title">超低灰分控制</div>
+                <div class="card-text">严选优质高纯石墨原材料，具备优异的耐热震性与抗折强度，显著延长负极材料烧结使用寿命，降低综合成本。</div>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
